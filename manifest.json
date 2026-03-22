@@ -1,0 +1,39 @@
+{
+  "name": "WM2 OGA International",
+  "short_name": "WM2",
+  "description": "Warehouse Management System — OGA International Co., Ltd.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06102b",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Inventory",
+      "url": "/?page=inventory",
+      "description": "เปิดหน้า Inventory โดยตรง"
+    },
+    {
+      "name": "Transactions",
+      "url": "/?page=transactions",
+      "description": "บันทึก IN/OUT"
+    }
+  ]
+}

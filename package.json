@@ -1,0 +1,12 @@
+{
+  "name": "wm2-oga-server",
+  "version": "2.2.0",
+  "description": "WM2 OGA International Local Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["wm2", "oga", "warehouse"],
+  "author": "OGA International Co., Ltd.",
+  "license": "UNLICENSED"
+}

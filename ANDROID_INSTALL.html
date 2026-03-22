@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดตั้ง WM2 บน Android</title>
+<style>
+body { font-family: 'Segoe UI', sans-serif; max-width: 480px; margin: 0 auto; padding: 20px; background: #f0f4ff; color: #1e293b; }
+h1 { color: #1e40af; font-size: 22px; margin-bottom: 6px; }
+.step { background: #fff; border-radius: 12px; padding: 16px 20px; margin: 12px 0; border-left: 4px solid #1e40af; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.step-num { font-size: 12px; font-weight: 700; color: #1e40af; text-transform: uppercase; letter-spacing: 0.05em; }
+.step h3 { margin: 4px 0 6px; font-size: 16px; }
+.step p { font-size: 14px; color: #475569; margin: 0; line-height: 1.6; }
+.url-box { background: #1e40af; color: #fff; border-radius: 8px; padding: 10px 14px; font-family: monospace; font-size: 13px; margin: 10px 0; word-break: break-all; }
+.badge { display: inline-block; background: #e0f2fe; color: #0369a1; border-radius: 20px; padding: 3px 10px; font-size: 12px; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>📱 ติดตั้ง WM2 บน Android</h1>
+<p style="color:#64748b;font-size:14px">คู่มือติดตั้ง PWA (Progressive Web App) สำหรับ PDA / Android</p>
+
+<div class="step">
+  <div class="step-num">ขั้นที่ 1</div>
+  <h3>🖥️ เริ่ม Server บน Windows</h3>
+  <p>รัน <strong>START_WM2.bat</strong> บนเครื่อง Windows จะแสดง URL เช่น:</p>
+  <div class="url-box">http://192.168.1.100:3388</div>
+  <p>จด IP ที่แสดง เพื่อเปิดจาก Android บน LAN เดียวกัน</p>
+</div>
+
+<div class="step">
+  <div class="step-num">ขั้นที่ 2</div>
+  <h3>🌐 เปิด Chrome บน Android</h3>
+  <p>พิมพ์ URL ที่ได้จาก Windows Server ในแถบที่อยู่ของ Chrome</p>
+</div>
+
+<div class="step">
+  <div class="step-num">ขั้นที่ 3</div>
+  <h3>⬇️ ติดตั้งเป็น App</h3>
+  <p>กด <strong>⋮ (เมนู 3 จุด)</strong> → <strong>"Add to Home screen"</strong> หรือ <strong>"ติดตั้งแอป"</strong><br>จะปรากฏ icon WM2 บน Home Screen</p>
+</div>
+
+<div class="step">
+  <div class="step-num">ขั้นที่ 4 (Google Sheets)</div>
+  <h3>☁️ ใช้งานผ่าน Internet โดยตรง</h3>
+  <p>หาก Deploy Apps Script แล้ว สามารถเปิด URL ของ Apps Script ใน Chrome โดยตรง ไม่ต้องการ Windows Server</p>
+  <div class="url-box">https://script.google.com/macros/s/YOUR_ID/exec</div>
+</div>
+
+<div class="step">
+  <div class="step-num">โหมด Offline</div>
+  <h3>📴 ใช้งานได้แม้ไม่มี Internet</h3>
+  <p>WM2 รองรับ <span class="badge">Service Worker</span> ข้อมูลจะถูก Cache ไว้ใน LocalStorage สามารถดู/แก้ไขได้แบบ offline แล้ว Sync เมื่อกลับมา Online</p>
+</div>
+</body>
+</html>
